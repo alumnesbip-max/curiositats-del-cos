@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M106 108l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M402 126l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="94" cy="368" r="6" fill="#FF6B57"/>
+  <circle cx="418" cy="358" r="6" fill="#1B9AAA"/>
+
+  <!-- Soft symmetrical mint/teal backdrop oval -->
+  <ellipse cx="256" cy="264" rx="184" ry="190" fill="#E7F8F2" opacity="0.65"/>
+
+  <!-- Soft mint lungs tucked gently behind the paired ribs -->
+  <g stroke="#1E293B" stroke-width="4.5" stroke-linejoin="round" opacity="0.92">
+    <path d="M242 132c-44 0-84 44-84 114 0 50 22 72 54 66 20-4 32-24 30-58z" fill="#6EE7B7"/>
+    <path d="M270 132c44 0 84 44 84 114 0 50-22 72-54 66-20-4-32-24-30-58z" fill="#6EE7B7"/>
+  </g>
+
+  <!-- Symmetrical front view of all 12 pairs of ribs clearly arranged left & right! -->
+  <g fill="#FAF3E0" stroke="#1E293B" stroke-width="4.2" stroke-linejoin="round">
+    <!-- Central sternum (slimmer upper tie so heart gleams in front) -->
+    <path d="M246 112h20l-4 76h-12z"/>
+    <path d="M249 278h14l-3 22h-8z"/>
+
+    <!-- Pair 1 -->
+    <path d="M238 118c-24-12-54-12-72 0-6 4-4 14 4 12 18-6 46-6 68 4z"/>
+    <path d="M274 118c24-12 54-12 72 0 6 4 4 14-4 12-18-6-46-6-68 4z"/>
+    <!-- Pair 2 -->
+    <path d="M238 140c-32-12-70-10-92 6-6 4-2 14 6 12 22-8 58-10 86 0z"/>
+    <path d="M274 140c32-12 70-10 92 6 6 4 2 14-6 12-22-8-58-10-86 0z"/>
+    <!-- Pair 3 -->
+    <path d="M238 164c-38-12-84-8-106 10-6 4-2 14 6 12 24-10 66-14 100-4z"/>
+    <path d="M274 164c38-12 84-8 106 10 6 4 2 14-6 12-24-10-66-14-100-4z"/>
+    <!-- Pair 4 -->
+    <path d="M238 190c-42-12-94-6-116 14-6 4-2 14 6 12 26-12 74-16 110-8z"/>
+    <path d="M274 190c42-12 94-6 116 14 6 4 2 14-6 12-26-12-74-16-110-8z"/>
+    <!-- Pair 5 -->
+    <path d="M238 216c-46-12-100-4-120 18-6 4-2 14 6 12 26-12 76-18 114-12z"/>
+    <path d="M274 216c46-12 100-4 120 18 6 4 2 14-6 12-26-12-76-18-114-12z"/>
+    <!-- Pair 6 -->
+    <path d="M238 242c-46-10-102-2-122 20-6 4-2 14 6 12 28-14 78-20 116-14z"/>
+    <path d="M274 242c46-10 102-2 122 20 6 4 2 14-6 12-28-14-78-20-116-14z"/>
+    <!-- Pair 7 -->
+    <path d="M238 268c-46-10-98 0-118 22-6 4-2 14 6 12 26-14 74-22 112-16z"/>
+    <path d="M274 268c46-10 98 0 118 22 6 4 2 14-6 12-26-14-74-22-112-16z"/>
+    <!-- Pair 8 -->
+    <path d="M238 294c-42-8-90 4-110 26-6 4-2 14 6 12 24-14 68-24 104-20z"/>
+    <path d="M274 294c42-8 90 4 110 26 6 4 2 14-6 12-24-14-68-24-104-20z"/>
+    <!-- Pair 9 -->
+    <path d="M214 316c-32 4-62 16-78 32-6 4-2 14 6 12 18-12 44-22 72-26z"/>
+    <path d="M298 316c32 4 62 16 78 32 6 4 2 14-6 12-18-12-44-22-72-26z"/>
+    <!-- Pair 10 -->
+    <path d="M214 342c-26 4-50 14-64 28-6 4-2 14 6 12 16-10 38-18 58-22z"/>
+    <path d="M298 342c26 4 50 14 64 28 6 4 2 14-6 12-16-10-38-18-58-22z"/>
+    <!-- Pair 11 (floating) -->
+    <path d="M218 370c-22 2-40 12-52 24-6 4 0 14 6 12 12-8 28-16 46-20z"/>
+    <path d="M294 370c22 2 40 12 52 24 6 4 0 14-6 12-12-8-28-16-46-20z"/>
+    <!-- Pair 12 (floating) -->
+    <path d="M224 398c-16 2-28 10-38 20-4 4 0 12 6 10 10-6 20-12 32-14z"/>
+    <path d="M288 398c16 2 28 10 38 20 4 4 0 12-6 10-10-6-20-12-32-14z"/>
+
+    <!-- Subtle central spine vertebrae peeking behind lower sternum -->
+    <rect x="242" y="308" width="28" height="16" rx="6"/>
+    <rect x="242" y="332" width="28" height="16" rx="6"/>
+    <rect x="242" y="356" width="28" height="16" rx="6"/>
+    <rect x="242" y="380" width="28" height="16" rx="6"/>
+    <rect x="242" y="404" width="28" height="16" rx="6"/>
+  </g>
+  <!-- Warm coral heart nestled clearly in the center -->
+  <path d="M256 276c-4-4-36-26-36-50 0-14 12-26 24-26 7 0 10 4 12 8 2-4 5-8 12-8 12 0 24 12 24 26 0 24-32 46-36 50z" fill="#FF6B57" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M234 214c-4 5-4 11 1 16" fill="none" stroke="#FFE1DC" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

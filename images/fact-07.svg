@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M412 104l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M92 146l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="88" cy="296" r="6" fill="#FF6B57"/>
+  <circle cx="428" cy="260" r="6" fill="#1B9AAA"/>
+
+  <!-- Ground patch -->
+  <ellipse cx="256" cy="452" rx="196" ry="20" fill="#E7F8F2" stroke="#10B981" stroke-width="4"/>
+
+  <!-- Giraffe on the left -->
+  <g>
+    <!-- Body back edge -->
+    <path d="M84 446v-44c0-38 24-62 56-62h54c18 0 32 14 32 34v72" fill="#FCD34D" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Long giraffe neck -->
+    <path d="M126 352L144 108h56l26 244z" fill="#FCD34D" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Spots on body -->
+    <ellipse cx="116" cy="390" rx="14" ry="11" fill="#F59E0B"/>
+    <ellipse cx="164" cy="414" rx="16" ry="12" fill="#FF6B57" opacity="0.85"/>
+    <circle cx="204" cy="382" r="10" fill="#F59E0B"/>
+    <!-- Giraffe mane tufts -->
+    <path d="M142 126l-14 6 12 10-14 8 12 10-14 10 12 10-14 10 12 10-14 10 12 10" fill="none" stroke="#854D0E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ossicones (horns) -->
+    <path d="M158 76V52M186 76V52" stroke="#1E293B" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="158" cy="48" r="7" fill="#FF6B57" stroke="#1E293B" stroke-width="4.5"/>
+    <circle cx="186" cy="48" r="7" fill="#FF6B57" stroke="#1E293B" stroke-width="4.5"/>
+    <!-- Ears -->
+    <ellipse cx="136" cy="86" rx="14" ry="8" transform="rotate(-24 136 86)" fill="#FCD34D" stroke="#1E293B" stroke-width="5"/>
+    <ellipse cx="206" cy="82" rx="14" ry="8" transform="rotate(20 206 82)" fill="#FCD34D" stroke="#1E293B" stroke-width="5"/>
+    <!-- Giraffe head -->
+    <path d="M146 74c20-12 58-6 66 16l28 18c10 8 8 24-4 30-16 8-48 10-72-2-22-10-32-44-18-62z" fill="#FCD34D" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Muzzle -->
+    <path d="M214 96c16 4 30 14 26 28-4 12-18 16-32 10z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    <circle cx="226" cy="112" r="3" fill="#1E293B"/>
+    <!-- Friendly eye & smile -->
+    <circle cx="186" cy="94" r="5" fill="#1E293B"/>
+    <path d="M206 122c6 4 14 4 20 0" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Teal X-ray window showing EXACTLY 7 tall vertebrae -->
+    <rect x="148" y="138" width="54" height="202" rx="22" fill="#1B9AAA" stroke="#1E293B" stroke-width="5"/>
+    <g fill="#FAF3E0" stroke="#1E293B" stroke-width="3.5">
+      <rect x="163" y="148" width="24" height="22" rx="7"/>
+      <rect x="163" y="175" width="24" height="22" rx="7"/>
+      <rect x="163" y="202" width="24" height="22" rx="7"/>
+      <rect x="163" y="229" width="24" height="22" rx="7"/>
+      <rect x="163" y="256" width="24" height="22" rx="7"/>
+      <rect x="163" y="283" width="24" height="22" rx="7"/>
+      <rect x="163" y="310" width="24" height="22" rx="7"/>
+    </g>
+    <!-- Highlight sheen -->
+    <path d="M156 156v164" stroke="#85DCE6" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Smiling child on the right -->
+  <g>
+    <!-- T-shirt / shoulders -->
+    <path d="M294 446v-46c0-26 24-44 62-44s62 18 62 44v46z" fill="#FF6B57" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Neck -->
+    <rect x="330" y="284" width="52" height="80" rx="18" fill="#F7C6A3" stroke="#1E293B" stroke-width="6"/>
+    <!-- Hair back -->
+    <path d="M292 222c-6-42 22-82 68-82 48 0 78 36 70 84-4 18-16 26-26 26l-96-4c-10-4-14-14-16-24z" fill="#47332B" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Head -->
+    <circle cx="356" cy="230" r="56" fill="#F7C6A3" stroke="#1E293B" stroke-width="6"/>
+    <!-- Hair bangs -->
+    <path d="M302 216c14-36 62-56 106-30-6-22-32-44-62-42-28 2-50 26-44 72z" fill="#47332B" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Ear -->
+    <circle cx="412" cy="234" r="12" fill="#F7C6A3" stroke="#1E293B" stroke-width="5"/>
+    <!-- Friendly face looking toward giraffe -->
+    <circle cx="332" cy="226" r="5" fill="#1E293B"/>
+    <circle cx="364" cy="226" r="5" fill="#1E293B"/>
+    <circle cx="320" cy="240" r="7" fill="#FF9585" opacity="0.65"/>
+    <circle cx="376" cy="240" r="7" fill="#FF9585" opacity="0.65"/>
+    <path d="M334 246c10 10 22 10 30 0" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Teal X-ray window showing EXACTLY 7 compact vertebrae -->
+    <rect x="334" y="294" width="44" height="68" rx="14" fill="#1B9AAA" stroke="#1E293B" stroke-width="5"/>
+    <g fill="#FAF3E0" stroke="#1E293B" stroke-width="2.2">
+      <rect x="345" y="300" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="308.5" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="317" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="325.5" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="334" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="342.5" width="22" height="6.2" rx="3"/>
+      <rect x="345" y="351" width="22" height="6.2" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Soft connecting comparison dotted wave between the two necks -->
+  <path d="M210 240c42-8 78 24 116 84" fill="none" stroke="#1B9AAA" stroke-width="4.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <circle cx="268" cy="264" r="22" fill="#FFFBF2" stroke="#1B9AAA" stroke-width="4.5"/>
+  <path d="M258 260h20M258 270h20" stroke="#FF6B57" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

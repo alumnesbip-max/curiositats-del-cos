@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M104 128l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M398 378l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="108" cy="368" r="6" fill="#FF6B57"/>
+
+  <!-- Cute wall calendar icon behind top right representing healing weeks -->
+  <g transform="translate(292, 82)">
+    <rect x="0" y="18" width="138" height="126" rx="20" fill="#FFFFFF" stroke="#1E293B" stroke-width="6"/>
+    <!-- Top coral header -->
+    <path d="M0 38c0-11 9-20 20-20h98c11 0 20 9 20 20v20H0z" fill="#FF6B57" stroke="#1E293B" stroke-width="6"/>
+    <!-- Binding rings -->
+    <rect x="30" y="2" width="14" height="30" rx="7" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    <rect x="94" y="2" width="14" height="30" rx="7" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    <!-- Calendar checkmarks/dots grid -->
+    <g fill="#E2E8F0">
+      <rect x="20" y="72" width="20" height="16" rx="4"/>
+      <rect x="48" y="72" width="20" height="16" rx="4"/>
+      <rect x="76" y="72" width="20" height="16" rx="4"/>
+      <rect x="104" y="72" width="20" height="16" rx="4"/>
+      <rect x="20" y="96" width="20" height="16" rx="4"/>
+      <rect x="48" y="96" width="20" height="16" rx="4"/>
+    </g>
+    <!-- Green healing checkmarks on later weeks -->
+    <rect x="76" y="96" width="20" height="16" rx="4" fill="#A7F3D0"/>
+    <rect x="104" y="96" width="20" height="16" rx="4" fill="#10B981"/>
+    <path d="M108 104l4 4 8-8" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="20" y="120" width="104" height="10" rx="5" fill="#10B981" opacity="0.25"/>
+  </g>
+
+  <!-- Friendly stylized arm in a pastel teal & coral decorated cast -->
+  <g transform="translate(54, 178)">
+    <!-- Cozy coral sling strap -->
+    <path d="M126 178L72 28c-6-16 14-28 28-14l96 148" fill="#FF9585" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Hand peeking out of cast -->
+    <g transform="translate(274, 108)">
+      <path d="M0 30c18-10 42-22 52-10 8 10-8 22-22 28 22-4 44-4 46 8 2 12-18 18-38 20 20 2 36 8 34 18-2 10-20 14-40 12 14 4 24 12 20 20-4 10-22 10-50 2z" fill="#F7C6A3" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+    <!-- Upper arm peeking left -->
+    <path d="M16 40c20-12 44-6 58 14l42 98-58 24-44-82c-10-20-10-46 2-54z" fill="#F7C6A3" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Plaster Cast sleeve -->
+    <path d="M68 158c0-14 14-26 30-26l190-16c16 0 28 14 28 32v62c0 18-12 32-28 32l-188 14c-26 2-46-18-46-44z" fill="#4DC0CE" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Cast rim cuff -->
+    <rect x="272" y="114" width="22" height="128" rx="11" fill="#E6F6F8" stroke="#1E293B" stroke-width="6"/>
+    <!-- Cute painted stickers/doodles on the cast! -->
+    <path d="M162 170l5-12 5 12 12 5-12 5-5 12-5-12-12-5z" fill="#FCD34D" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M226 196c-4-4-20-14-20-26 0-8 6-14 12-14 4 0 7 3 8 6 1-3 4-6 8-6 6 0 12 6 12 14 0 12-16 22-20 26z" fill="#FF6B57" stroke="#1E293B" stroke-width="3.5"/>
+    <circle cx="116" cy="202" r="9" fill="#6EE7B7" stroke="#1E293B" stroke-width="3.5"/>
+  </g>
+
+  <!-- Floating small healing bone below with glowing mending seam -->
+  <g transform="translate(232, 434)">
+    <path d="M-44-16c-12-2-20-12-18-22 2-12 12-18 22-14 4 2 8 6 10 10h60c2-4 6-8 10-10 10-4 20 2 22 14 2 10-6 20-18 22 12 2 20 12 18 22-2 12-12 18-22 14-4-2-8-6-10-10h-60c-2 4-6 8-10 10-10 4-20-2-22-14-2-10 6-20 18-22z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Glowing green healing suture spark -->
+    <path d="M0-26v20" stroke="#10B981" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="-16" r="14" fill="none" stroke="#6EE7B7" stroke-width="4"/>
+  </g>
+</svg>

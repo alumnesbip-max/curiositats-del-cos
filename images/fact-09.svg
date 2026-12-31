@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M126 118l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M398 378l4-11 4 11 11 4-11 4-4 11-4-11-11-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="114" cy="364" r="6" fill="#FF6B57"/>
+  <circle cx="386" cy="112" r="5" fill="#1B9AAA"/>
+
+  <!-- Big tilted cutaway bone -->
+  <g transform="rotate(-24 256 266)">
+    <!-- Outer ivory bone body -->
+    <path d="M98 214c-26 0-44-20-44-42 0-24 20-44 46-42 16 1 30 12 36 26h240c6-14 20-25 36-26 26-2 46 18 46 42 0 22-18 42-44 42 26 0 44 20 44 42 0 24-20 44-46 42-16-1-30-12-36-26H136c-6 14-20 25-36 26-26 2-46-18-46-42 0-22 18-42 44-42z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Bone top highlight -->
+    <path d="M144 176h222" stroke="#FFFDF6" stroke-width="10" stroke-linecap="round"/>
+    <!-- Spongy inner bone ends -->
+    <ellipse cx="136" cy="214" rx="22" ry="38" fill="#EEDFB9" stroke="#1E293B" stroke-width="5"/>
+    <g fill="#CBB483">
+      <circle cx="130" cy="196" r="3.5"/><circle cx="144" cy="204" r="3"/><circle cx="132" cy="220" r="4"/>
+      <circle cx="144" cy="232" r="3"/><circle cx="130" cy="238" r="2.5"/>
+    </g>
+    <!-- Soft coral-red marrow factory center -->
+    <rect x="136" y="182" width="232" height="64" rx="20" fill="#FF6B57" stroke="#1E293B" stroke-width="5.5"/>
+    <!-- Marrow texture waves -->
+    <path d="M156 206c20-10 40 10 60 0s40 10 60 0 40 10 60 0" fill="none" stroke="#E54E3A" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+    <path d="M168 228c16 8 34-8 50 0s34-8 50 0 34-8 50 0" fill="none" stroke="#FF9585" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Cheerful round red blood cells emerging inside -->
+    <g fill="#DC2626" stroke="#1E293B" stroke-width="3.5">
+      <circle cx="182" cy="214" r="14"/>
+      <circle cx="242" cy="204" r="12"/>
+      <circle cx="300" cy="218" r="15"/>
+    </g>
+    <g fill="#FF9585">
+      <circle cx="182" cy="214" r="6"/>
+      <circle cx="242" cy="204" r="5"/>
+      <circle cx="300" cy="218" r="6.5"/>
+    </g>
+  </g>
+
+  <!-- Playful stream of red blood cells floating out of the bone marrow factory -->
+  <g>
+    <path d="M236 196c-6-44 10-86 58-108" fill="none" stroke="#FF9585" stroke-width="4" stroke-dasharray="6 9" stroke-linecap="round"/>
+    <path d="M292 288c34 28 54 64 60 100" fill="none" stroke="#FF9585" stroke-width="4" stroke-dasharray="6 9" stroke-linecap="round"/>
+
+    <!-- Floating RBC 1 (clear above bone) -->
+    <g transform="translate(226, 102)">
+      <circle cx="0" cy="0" r="22" fill="#FF6B57" stroke="#1E293B" stroke-width="5"/>
+      <ellipse cx="0" cy="0" rx="10" ry="8" fill="#E54E3A"/>
+      <circle cx="-7" cy="-7" r="4" fill="#FFFBF2" opacity="0.8"/>
+    </g>
+    <!-- Floating RBC 2 (clear upper right) -->
+    <g transform="translate(308, 92)">
+      <circle cx="0" cy="0" r="18" fill="#FF6B57" stroke="#1E293B" stroke-width="4.5"/>
+      <ellipse cx="0" cy="0" rx="8" ry="6.5" fill="#E54E3A"/>
+      <circle cx="-5" cy="-5" r="3" fill="#FFFBF2" opacity="0.8"/>
+    </g>
+    <!-- Floating RBC 3 (clear right side) -->
+    <g transform="translate(422, 294)">
+      <circle cx="0" cy="0" r="16" fill="#FF6B57" stroke="#1E293B" stroke-width="4.5"/>
+      <ellipse cx="0" cy="0" rx="7" ry="5.5" fill="#E54E3A"/>
+      <circle cx="-5" cy="-5" r="2.5" fill="#FFFBF2" opacity="0.8"/>
+    </g>
+    <!-- Floating RBC 4 (clear bottom right) -->
+    <g transform="translate(342, 384)">
+      <circle cx="0" cy="0" r="21" fill="#FF6B57" stroke="#1E293B" stroke-width="5"/>
+      <ellipse cx="0" cy="0" rx="9" ry="7.5" fill="#E54E3A"/>
+      <circle cx="-6" cy="-6" r="3.5" fill="#FFFBF2" opacity="0.8"/>
+    </g>
+    <!-- Cute white blood cell buddy -->
+    <g transform="translate(232, 396)">
+      <circle cx="0" cy="0" r="19" fill="#E6F6F8" stroke="#1E293B" stroke-width="4.5"/>
+      <circle cx="-5" cy="-3" r="2.5" fill="#1E293B"/>
+      <circle cx="5" cy="-3" r="2.5" fill="#1E293B"/>
+      <path d="M-4 5c3 3 6 3 9 0" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

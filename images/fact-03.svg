@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles & playful accents -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 175l5-14 5 14 14 5-14 5-5 14-5-14-14-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+    <path d="M396 146l4-11 4 11 11 4-11 4-4 11-4-11-11-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+    <path d="M388 332l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+    <circle cx="132" cy="312" r="6" fill="#FF6B57"/>
+    <circle cx="152" cy="116" r="5" fill="#1B9AAA"/>
+    <circle cx="404" cy="242" r="5" fill="#FF6B57"/>
+    <circle cx="118" cy="248" r="7" fill="none" stroke="#10B981" stroke-width="3"/>
+    <circle cx="372" cy="396" r="6" fill="none" stroke="#1B9AAA" stroke-width="3"/>
+    <!-- Strength motion arcs -->
+    <path d="M148 228c-14 26-14 56 0 82" stroke="#F59E0B" stroke-width="5"/>
+    <path d="M362 214c16 28 16 64 0 92" stroke="#FF6B57" stroke-width="5"/>
+  </g>
+
+  <!-- Stylized leg/thigh silhouette -->
+  <g>
+    <path d="M214 78c-36 10-62 34-66 78-4 44 10 92 24 140 12 42 18 76 18 118 0 18 14 26 42 26 24 0 40-10 42-28 4-36 12-76 26-114 18-48 40-98 38-152-2-48-28-72-72-76-18-2-36 2-52 8z" fill="#4DC0CE" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Soft inner leg highlight -->
+    <path d="M180 126c-12 28-10 72 6 120 12 36 20 74 22 114" fill="none" stroke="#85DCE6" stroke-width="10" stroke-linecap="round" opacity="0.65"/>
+    <!-- Soft lower shading -->
+    <path d="M312 132c14 36 2 84-16 130-16 40-26 84-30 132" fill="none" stroke="#1B9AAA" stroke-width="14" stroke-linecap="round" opacity="0.45"/>
+    <!-- Cute sneaker/sock hint at bottom -->
+    <path d="M192 406h82c22 0 38 14 38 28 0 12-10 20-26 20H198c-12 0-20-8-20-20 0-16 4-28 14-28z" fill="#FF6B57" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M180 434h130c2 12-8 20-24 20H198c-10 0-18-8-18-20z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+  </g>
+
+  <!-- Big strong Femur bone inside the thigh -->
+  <g transform="rotate(-12 252 246)">
+    <!-- Femoral head (ball joint) -->
+    <circle cx="222" cy="116" r="28" fill="#FAF3E0" stroke="#1E293B" stroke-width="6"/>
+    <!-- Neck and trochanter -->
+    <path d="M242 136c16-12 34-8 42 8 6 12 2 28-6 36l-8 164c16 6 24 20 20 34-4 15-20 24-35 18-7-3-12-8-15-14-5 6-12 10-21 10-16 0-29-12-29-27 0-12 8-22 18-26l8-158c-12-8-18-22-14-36 3-10 10-18 18-22l22 13z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Bone shading -->
+    <path d="M258 176l-8 168c10 4 16 14 14 25-2 10-11 16-21 15" fill="none" stroke="#E5D3AD" stroke-width="10" stroke-linecap="round"/>
+    <!-- Bone shine highlight -->
+    <path d="M236 184l-6 144" fill="none" stroke="#FFFDF6" stroke-width="9" stroke-linecap="round"/>
+    <path d="M210 108c4-10 14-14 24-11" fill="none" stroke="#FFFDF6" stroke-width="6" stroke-linecap="round"/>
+    <!-- Knee condyle crease -->
+    <path d="M226 376c6-5 14-5 20 0" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Femur shaft detail ticks -->
+    <path d="M232 232h10M228 286h12" stroke="#D9C498" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Playful gold crown resting above the strong femur -->
+  <g transform="translate(228, 42) rotate(10)">
+    <path d="M6 48L0 14l20 16 18-24 18 24 20-16-6 34z" fill="#FCD34D" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="0" cy="12" r="5" fill="#FF6B57" stroke="#1E293B" stroke-width="3"/>
+    <circle cx="38" cy="4" r="6" fill="#1B9AAA" stroke="#1E293B" stroke-width="3"/>
+    <circle cx="76" cy="12" r="5" fill="#FF6B57" stroke="#1E293B" stroke-width="3"/>
+    <rect x="6" y="42" width="64" height="10" rx="5" fill="#F59E0B" stroke="#1E293B" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Cheerful summer sun top right -->
+  <g transform="translate(392, 110)">
+    <g stroke="#F59E0B" stroke-width="7" stroke-linecap="round">
+      <path d="M0-54v-16M0 54v16M-54 0h-16M54 0h16M-38-38l-11-11M38-38l11-11M-38 38l-11 11M38 38l11 11"/>
+    </g>
+    <circle cx="0" cy="0" r="40" fill="#FCD34D" stroke="#1E293B" stroke-width="5.5"/>
+    <circle cx="-12" cy="-5" r="3.5" fill="#1E293B"/>
+    <circle cx="12" cy="-5" r="3.5" fill="#1E293B"/>
+    <path d="M-12 10c8 8 16 8 24 0" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M106 146l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="102" cy="288" r="6" fill="#FF6B57"/>
+
+  <!-- Ground grass patch -->
+  <ellipse cx="256" cy="452" rx="196" ry="20" fill="#E7F8F2" stroke="#10B981" stroke-width="4"/>
+
+  <!-- Wooden Growth Ruler (Left/center-back) -->
+  <g transform="translate(274, 108)">
+    <rect x="0" y="0" width="76" height="340" rx="16" fill="#FDE68A" stroke="#1E293B" stroke-width="6"/>
+    <!-- Ruler tick marks -->
+    <g stroke="#1E293B" stroke-width="4.5" stroke-linecap="round">
+      <path d="M0 32h26M0 54h16M0 76h26M0 98h16M0 120h26M0 142h16M0 164h26M0 186h16M0 208h26M0 230h16M0 252h26M0 274h16M0 296h26M0 318h16"/>
+    </g>
+    <!-- Little pencil tick milestones rising upward -->
+    <path d="M36 254h28M36 196h28M36 138h28" stroke="#FF6B57" stroke-width="6" stroke-linecap="round"/>
+    <path d="M36 82h28" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+    <!-- Upward growth arrow floating beside ruler -->
+    <path d="M104 268V118M86 138l18-24 18 24" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Smiling School-age Kid standing tall beside growth chart -->
+  <g transform="translate(114, 152)">
+    <!-- Hair -->
+    <path d="M36 62c-4-34 22-56 52-56 32 0 56 22 52 58-2 14-12 20-20 20H54c-10 0-16-8-18-22z" fill="#47332B" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Head -->
+    <circle cx="88" cy="68" r="46" fill="#F7C6A3" stroke="#1E293B" stroke-width="6"/>
+    <!-- Bangs -->
+    <path d="M46 58c16-24 54-36 84-16-6-22-26-34-48-32-24 2-38 20-36 48z" fill="#47332B" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Happy eyes & grin -->
+    <circle cx="72" cy="68" r="4.5" fill="#1E293B"/>
+    <circle cx="104" cy="68" r="4.5" fill="#1E293B"/>
+    <circle cx="60" cy="80" r="6" fill="#FF9585" opacity="0.65"/>
+    <circle cx="116" cy="80" r="6" fill="#FF9585" opacity="0.65"/>
+    <path d="M76 84c8 9 18 9 26 0" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Proud arms raised slightly / hands on hips -->
+    <path d="M52 134l-26 38 18 28M124 134l26 38-18 28" fill="none" stroke="#1E293B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 134l-26 38 18 28M124 134l26 38-18 28" fill="none" stroke="#F7C6A3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bright Coral T-shirt -->
+    <path d="M50 120h76l10 100H40z" fill="#FF6B57" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Teal shorts -->
+    <path d="M40 218h96v36H94l-6-16-6 16H40z" fill="#1B9AAA" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Legs & shoes -->
+    <rect x="52" y="254" width="22" height="36" rx="10" fill="#F7C6A3" stroke="#1E293B" stroke-width="5.5"/>
+    <rect x="102" y="254" width="22" height="36" rx="10" fill="#F7C6A3" stroke="#1E293B" stroke-width="5.5"/>
+    <path d="M42 288h36v14H42c-6 0-8-14 0-14z" fill="#FCD34D" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M98 288h36c8 0 6 14 0 14H98z" fill="#FCD34D" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Measurement pointer line from top of kid's head to ruler -->
+  <path d="M236 174h44" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+</svg>

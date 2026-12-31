@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles & bending motion arc -->
+  <path d="M120 132l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M398 318l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <path d="M138 338c-28-46-24-112 10-156" fill="none" stroke="#1B9AAA" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <path d="M130 186l20-8-2 22" fill="none" stroke="#1B9AAA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="388" cy="148" r="6" fill="#FF6B57"/>
+
+  <!-- Bent knee silhouette in soft coral/teal -->
+  <g>
+    <!-- Upper thigh silhouette -->
+    <path d="M294 68l108 32-118 190c-14 22-46 22-62 4-16-16-18-48-2-68z" fill="#CDEEF2" stroke="#1B9AAA" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Lower shin silhouette -->
+    <path d="M226 266c16-16 44-16 62 0l104 166-102 30-74-142c-12-22-8-38 10-54z" fill="#CDEEF2" stroke="#1B9AAA" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Upper femur bone coming down into knee joint -->
+  <g>
+    <path d="M312 88l60 18-92 148c-12 20-38 22-54 6-14-14-14-38 2-52z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M332 110l-72 116" stroke="#FFFDF6" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Lower tibia bone going down -->
+  <g>
+    <path d="M236 286c16-12 40-8 50 10l78 134-54 18-76-114c-12-18-12-38 2-48z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M254 316l62 98" stroke="#FFFDF6" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Soft teal tendon strap connecting over kneecap -->
+  <path d="M252 172c-34 38-52 84-26 156" fill="none" stroke="#FF6B57" stroke-width="14" stroke-linecap="round" opacity="0.88"/>
+  <path d="M252 172c-34 38-52 84-26 156" fill="none" stroke="#1E293B" stroke-width="4" stroke-dasharray="1 100" stroke-linecap="round"/>
+
+  <!-- Highlighted round ivory Patella (ròtula) shielding the joint -->
+  <g>
+    <!-- Soft golden attention halo -->
+    <circle cx="204" cy="248" r="52" fill="#FEF6E4" opacity="0.9"/>
+    <circle cx="204" cy="248" r="46" fill="none" stroke="#F59E0B" stroke-width="4" stroke-dasharray="8 8"/>
+    <!-- Rounded shield-like kneecap -->
+    <path d="M204 214c18 0 30 16 28 36-2 18-14 34-28 34s-26-16-28-34c-2-20 10-36 28-36z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M192 228c6-4 14-4 20 0" fill="none" stroke="#FFFDF6" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="204" cy="252" r="9" fill="#FCD34D" stroke="#1E293B" stroke-width="3.5"/>
+  </g>
+</svg>

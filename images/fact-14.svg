@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Protective glowing shield aura -->
+  <path d="M256 64l154 52v138c0 96-66 164-154 198-88-34-154-102-154-198V116z" fill="#E6F6F8" stroke="#1B9AAA" stroke-width="5" stroke-dasharray="14 10" stroke-linejoin="round"/>
+  <!-- Sparkles -->
+  <path d="M424 128l4-11 4 11 11 4-11 4-4 11-4-11-11-4z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M78 312l4-11 4 11 11 4-11 4-4 11-4-11-11-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+
+  <!-- Soft teal lungs safely inside -->
+  <g stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round">
+    <!-- Trachea -->
+    <rect x="242" y="106" width="28" height="62" rx="10" fill="#CDEEF2"/>
+    <path d="M244 124h24M244 138h24M244 152h24" stroke="#1B9AAA" stroke-width="4" stroke-linecap="round"/>
+    <!-- Left lung -->
+    <path d="M238 158c-44-6-86 38-88 106-2 52 22 76 58 68 24-6 36-30 34-68z" fill="#4DC0CE"/>
+    <!-- Right lung -->
+    <path d="M274 158c44-6 86 38 88 106 2 52-22 76-58 68-24-6-36-30-34-68z" fill="#4DC0CE"/>
+  </g>
+  <!-- Cute coral Heart nestled in center -->
+  <path d="M256 296c-6-6-48-34-48-68 0-20 16-34 32-34 10 0 14 6 16 10 2-4 6-10 16-10 16 0 32 14 32 34 0 34-42 62-48 68z" fill="#FF6B57" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M226 218c-4 6-4 14 2 20" fill="none" stroke="#FFE1DC" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Protective Ribcage arching around lungs and heart (3/4 front view) -->
+  <g fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round">
+    <!-- Left curved rib arcs -->
+    <path d="M138 192c28-24 72-24 102-8v16c-30-10-68-10-90 8-10 8-22-6-12-16z"/>
+    <path d="M126 234c34-26 78-24 110-8v16c-32-12-72-10-96 10-12 8-26-8-14-18z"/>
+    <path d="M128 278c34-24 78-22 110-6v16c-32-12-70-12-96 8-12 8-26-8-14-18z"/>
+    <path d="M142 322c30-20 70-18 100-4v16c-28-10-64-10-86 6-12 8-26-8-14-18z"/>
+    <path d="M168 362c22-14 54-12 76-2v16c-20-6-48-8-64 4-10 8-24-8-12-18z"/>
+    <!-- Right curved rib arcs -->
+    <path d="M374 192c-28-24-72-24-102-8v16c30-10 68-10 90 8 10 8 22-6 12-16z"/>
+    <path d="M386 234c-34-26-78-24-110-8v16c32-12 72-10 96 10 12 8 26-8 14-18z"/>
+    <path d="M384 278c-34-24-78-22-110-6v16c32-12 70-12 96 8 12 8 26-8 14-18z"/>
+    <path d="M370 322c-30-20-70-18-100-4v16c28-10 64-10 86 6 12 8 26-8 14-18z"/>
+    <path d="M344 362c-22-14-54-12-76-2v16c20-6 48-8 64 4 10 8 24-8 12-18z"/>
+    <!-- Central sternum tie (shorter & slimmer so heart pops clearly!) -->
+    <path d="M244 164h24l-5 56h-14z"/>
+    <path d="M249 306h14l-3 36h-8z"/>
+  </g>
+  <!-- Bring bright coral Heart softly peeking through the protective ribs -->
+  <path d="M256 294c-5-5-40-28-40-56 0-16 14-28 28-28 8 0 11 5 12 8 1-3 4-8 12-8 14 0 28 12 28 28 0 28-35 51-40 56z" fill="#FF6B57" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M230 226c-4 6-4 12 2 18" fill="none" stroke="#FFE1DC" stroke-width="5" stroke-linecap="round"/>
+</svg>

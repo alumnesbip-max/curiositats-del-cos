@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M256 64l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M84 206l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="424" cy="186" r="6" fill="#FF6B57"/>
+  <circle cx="96" cy="368" r="5" fill="#1B9AAA"/>
+
+  <!-- Soft backdrop halo -->
+  <circle cx="256" cy="272" r="184" fill="#F6EFE0" opacity="0.7"/>
+
+  <!-- Glass of milk (Top left) -->
+  <g transform="translate(108, 108)">
+    <polygon points="10,16 96,16 84,158 22,158" fill="#E6F6F8" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Milk liquid -->
+    <polygon points="14,50 92,50 82,154 24,154" fill="#FFFFFF" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="53" cy="50" rx="39" ry="8" fill="#FFFBF2" stroke="#1E293B" stroke-width="4"/>
+    <!-- Striped coral straw -->
+    <path d="M68 48l16-48" stroke="#1E293B" stroke-width="14" stroke-linecap="round"/>
+    <path d="M68 48l16-48" stroke="#FF6B57" stroke-width="7" stroke-linecap="round"/>
+    <!-- Glass shine -->
+    <path d="M26 68l6 68" stroke="#CDEEF2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bright green broccoli floret (Top right) -->
+  <g transform="translate(298, 94)">
+    <!-- Stalk -->
+    <path d="M56 104h38l-8 56c-1 8-7 14-14 14h-6c-8 0-14-6-15-14z" fill="#86EFAC" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Leafy crown puffs -->
+    <path d="M36 108c-22-2-34-22-24-42 6-12 20-18 32-14 4-22 24-36 46-30 16 4 28 16 30 32 18 0 32 16 28 34-4 18-22 26-40 20-10 10-28 12-42 4-10 6-22 4-30-4z" fill="#10B981" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Texture highlights -->
+    <circle cx="54" cy="58" r="10" fill="#6EE7B7" opacity="0.65"/>
+    <circle cx="94" cy="54" r="12" fill="#6EE7B7" opacity="0.65"/>
+    <circle cx="118" cy="82" r="9" fill="#6EE7B7" opacity="0.65"/>
+  </g>
+
+  <!-- Bowl of creamy yogurt (Bottom left) -->
+  <g transform="translate(76, 294)">
+    <!-- Yogurt swirl inside -->
+    <ellipse cx="82" cy="40" rx="68" ry="22" fill="#FFFFFF" stroke="#1E293B" stroke-width="5.5"/>
+    <path d="M56 38c12-20 40-20 50-4" fill="none" stroke="#E6F6F8" stroke-width="8" stroke-linecap="round"/>
+    <!-- Little spoon -->
+    <path d="M110 26l34-28" stroke="#1E293B" stroke-width="11" stroke-linecap="round"/>
+    <path d="M110 26l34-28" stroke="#1B9AAA" stroke-width="5" stroke-linecap="round"/>
+    <!-- Bowl -->
+    <path d="M14 40h136c0 48-28 84-68 84S14 88 14 40z" fill="#1B9AAA" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Bowl stripe -->
+    <path d="M22 68h120" stroke="#85DCE6" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wedge of Swiss cheese (Bottom right) -->
+  <g transform="translate(278, 286)">
+    <polygon points="10,58 146,16 146,112 10,124" fill="#FCD34D" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="10,58 104,0 146,16" fill="#FDE68A" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cheese holes -->
+    <circle cx="52" cy="84" r="13" fill="#F59E0B" stroke="#1E293B" stroke-width="4"/>
+    <circle cx="102" cy="64" r="16" fill="#F59E0B" stroke="#1E293B" stroke-width="4"/>
+    <circle cx="116" cy="98" r="9" fill="#F59E0B" stroke="#1E293B" stroke-width="3.5"/>
+    <ellipse cx="92" cy="24" rx="10" ry="5" fill="#F59E0B"/>
+  </g>
+
+  <!-- Almonds scattered gently bottom center -->
+  <g fill="#C68B59" stroke="#1E293B" stroke-width="4.5">
+    <path d="M222 412c14-14 34-8 38 6 4 14-10 26-26 22s-26-14-12-28z"/>
+    <path d="M276 420c14-12 32-4 34 10 2 14-14 22-28 16s-20-14-6-26z"/>
+    <path d="M250 434c10-12 28-10 34 2 6 12-4 24-18 22s-26-12-16-24z" fill="#D49B6A"/>
+  </g>
+
+  <!-- Center Happy Glowing Bone -->
+  <g transform="translate(256, 260) rotate(-14)">
+    <path d="M-46 0c-16-2-26-14-24-28 2-14 16-22 30-16 6 2 12 8 14 14h52c2-6 8-12 14-14 14-6 28 2 30 16 2 14-8 26-24 28 16 2 26 14 24 28-2 14-16 22-30 16-6-2-12-8-14-14h-52c-2 6-8 12-14 14-14 6-28-2-30-16-2-14 8-26 24-28z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-26-18h52" stroke="#FFFDF6" stroke-width="6" stroke-linecap="round"/>
+    <!-- Cute happy face on bone -->
+    <circle cx="-12" cy="-3" r="4" fill="#1E293B"/>
+    <circle cx="12" cy="-3" r="4" fill="#1E293B"/>
+    <circle cx="-23" cy="5" r="5" fill="#FF9585" opacity="0.65"/>
+    <circle cx="23" cy="5" r="5" fill="#FF9585" opacity="0.65"/>
+    <path d="M-8 6c5 6 11 6 16 0" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

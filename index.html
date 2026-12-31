@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curiositats del cos · 24 «Sabies que...?» dels ossos</title>
+  <meta name="description" content="Descobreix 24 curiositats sorprenents sobre els ossos i l'esquelet humà amb il·lustracions, filtres, seguiment de lectura i un qüestionari interactiu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inici" aria-label="Curiositats del cos">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M11.2 12.2a3.7 3.7 0 1 1 3.4-5.2c1.1-.4 2.1.2 2.4 1.2l4.4 12.8c.9-.1 1.9.1 2.7.7a3.7 3.7 0 1 1-4.8 5.6 3.7 3.7 0 0 1-1.3-2.6l-4.4-12.7c-.9.1-1.7.1-2.4.2Z" fill="#FFFBF2" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(-18 18 18)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Curiositats del cos</strong>
+          <span>L'aventura dels ossos</span>
+        </span>
+      </a>
+      <nav class="header-actions" aria-label="Accions principals">
+        <a href="#galeria" class="nav-link">Explora</a>
+        <a href="#quiz" class="nav-link">Joc</a>
+        <button type="button" class="btn-pill btn-pill-primary" id="openRandomBtn">
+          <span aria-hidden="true">🎲</span> Sorprèn-me
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inici">
+    <section class="hero">
+      <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">🦴 Enciclopèdia visual · 24 curiositats</span>
+          <h1>Descobreix tots els secrets del nostre <span>esquelet</span>!</h1>
+          <p class="hero-subtitle">
+            Des del petitíssim estrep de l'orella fins al fortíssim fèmur de la cuixa:
+            explora cada «Sabies que...?» amb una il·lustració única, guarda els que ja coneixes i posa't a prova.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#galeria" class="btn-pill btn-pill-primary btn-lg">Comença a explorar</a>
+            <a href="#quiz" class="btn-pill btn-pill-ghost btn-lg">Fes el qüestionari</a>
+          </div>
+          <dl class="hero-stats" aria-label="Dades ràpides de l'esquelet">
+            <div class="stat-pill">
+              <dt>Ossos d'adult</dt>
+              <dd>206</dd>
+            </div>
+            <div class="stat-pill">
+              <dt>En néixer</dt>
+              <dd>~300</dd>
+            </div>
+            <div class="stat-pill">
+              <dt>Vèrtebres</dt>
+              <dd>33</dd>
+            </div>
+            <div class="stat-pill">
+              <dt>Costelles</dt>
+              <dd>12 parells</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-showcase" aria-hidden="true">
+          <div class="hero-card hero-card-main">
+            <img src="images/fact-01.jpg" alt="Il·lustració d'un esquelet humà amable" />
+            <div class="hero-card-tag">206 ossos treballant en equip</div>
+          </div>
+          <div class="hero-card hero-card-float hero-card-top">
+            <img src="images/fact-07.svg" alt="" />
+          </div>
+          <div class="hero-card hero-card-float hero-card-bottom">
+            <img src="images/fact-11.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="progress-banner" aria-label="El teu progrés">
+      <div class="container progress-inner">
+        <div class="progress-info">
+          <span class="progress-emoji" aria-hidden="true">🏆</span>
+          <div>
+            <strong>El teu quadern d'exploració: <span id="progressCount">0</span> / 24 descoberts</strong>
+            <p id="progressMessage">Marca cada targeta quan l'hagis llegida per completar la col·lecció!</p>
+          </div>
+        </div>
+        <div class="progress-meter-wrap">
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <button type="button" class="link-reset" id="resetProgressBtn">Reinicia</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-section" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Totes les fitxes il·lustrades</span>
+            <h2>Les 24 curiositats «Sabies que...?»</h2>
+          </div>
+          <label class="search-box" aria-label="Cerca una curiositat">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <input type="search" id="searchInput" placeholder="Cerca: girafa, fèmur, calci..." autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtra per tema" id="filterBar">
+          <button type="button" class="filter-chip is-active" data-filter="tot" role="tab" aria-selected="true">✨ Totes (24)</button>
+          <button type="button" class="filter-chip" data-filter="estructura" role="tab" aria-selected="false">🦴 Estructura i mides</button>
+          <button type="button" class="filter-chip" data-filter="salut" role="tab" aria-selected="false">🥛 Salut i força</button>
+          <button type="button" class="filter-chip" data-filter="creixement" role="tab" aria-selected="false">🌱 Creixement i vida</button>
+          <button type="button" class="filter-chip" data-filter="sorprenents" role="tab" aria-selected="false">🦒 Dades sorprenents</button>
+        </div>
+
+        <div class="facts-grid" id="factsGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p class="empty-emoji" aria-hidden="true">🔍</p>
+          <h3>No hem trobat cap curiositat</h3>
+          <p>Prova una altra paraula o torna a mostrar totes les fitxes.</p>
+          <button type="button" class="btn-pill btn-pill-primary" id="clearFiltersBtn">Mostra les 24</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="container">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <span class="section-kicker quiz-kicker">Posa't a prova!</span>
+            <h2>Quant en saps dels ossos?</h2>
+            <p>Un mini qüestionari de 8 preguntes inspirat en les 24 curiositats.</p>
+          </div>
+
+          <div id="quizBody" class="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Curiositats del cos</strong> · Fet per aprendre, descobrir i meravellar-se amb l'esquelet humà.</p>
+      <a href="#inici" class="footer-top">↑ Torna amunt</a>
+    </div>
+  </footer>
+
+  <!-- Modal / Visor de fitxa -->
+  <div class="modal-backdrop" id="factModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tanca la fitxa">✕</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-content">
+          <div class="modal-meta">
+            <span class="fact-number" id="modalNumber"></span>
+            <span class="category-badge" id="modalCategory"></span>
+          </div>
+          <p class="modal-kicker">Sabies que...?</p>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-tip" id="modalTip"></p>
+          <div class="modal-actions">
+            <button type="button" class="btn-pill btn-discover" id="modalDiscoverBtn">
+              <span aria-hidden="true">☆</span> Marca com a descobert
+            </button>
+          </div>
+          <div class="modal-nav">
+            <button type="button" class="btn-nav" id="modalPrevBtn">← Anterior</button>
+            <span class="modal-counter" id="modalCounter">1 / 24</span>
+            <button type="button" class="btn-nav" id="modalNextBtn">Següent →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M108 136l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M402 152l4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="114" cy="364" r="6" fill="#FF6B57"/>
+  <circle cx="404" cy="346" r="6" fill="#1B9AAA"/>
+
+  <!-- Soft teal neck/throat silhouette -->
+  <g>
+    <path d="M148 80c12 36 22 68 22 104 0 40-16 86-16 140 0 46 28 84 68 98h68c40-14 68-52 68-98 0-54-16-100-16-140 0-36 10-68 22-104z" fill="#E6F6F8" stroke="#1B9AAA" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Subtle chin hint at top -->
+    <path d="M196 80c16 32 40 44 60 44s44-12 60-44" fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Soft dashed floating halo around hyoid -->
+    <ellipse cx="256" cy="248" rx="108" ry="62" fill="none" stroke="#F59E0B" stroke-width="4" stroke-dasharray="9 9"/>
+  </g>
+
+  <!-- Soft coral-red muscle bands & teal elastic ligaments suspending hyoid -->
+  <g stroke="#1E293B" stroke-width="4.5" stroke-linecap="round">
+    <!-- Top suspensory muscles (to chin/skull) -->
+    <path d="M224 128l-8 92" stroke="#FF6B57" stroke-width="14"/>
+    <path d="M288 128l8 92" stroke="#FF6B57" stroke-width="14"/>
+    <path d="M182 146l24 84" stroke="#4DC0CE" stroke-width="10"/>
+    <path d="M330 146l-24 84" stroke="#4DC0CE" stroke-width="10"/>
+    <!-- Lower strap muscles -->
+    <path d="M228 272l-18 118" stroke="#FF6B57" stroke-width="14"/>
+    <path d="M284 272l18 118" stroke="#FF6B57" stroke-width="14"/>
+    <path d="M256 276v118" stroke="#4DC0CE" stroke-width="10"/>
+  </g>
+
+  <!-- Floating U-shaped Hyoid bone -->
+  <g transform="translate(256, 246)">
+    <!-- Outer U-shape horns -->
+    <path d="M-76-36c-12-10-22 2-12 16 14 20 34 42 54 52 12 6 22 8 34 8s22-2 34-8c20-10 40-32 54-52 10-14 0-26-12-16-14 14-32 32-48 40-10 4-18 6-28 6s-18-2-28-6c-16-8-34-26-48-40z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Tiny central horn highlights -->
+    <path d="M-24 22c16 6 32 6 48 0" fill="none" stroke="#FFFDF6" stroke-width="6" stroke-linecap="round"/>
+    <!-- Little glowing dots marking "free floating!" -->
+    <circle cx="-82" cy="-26" r="5" fill="#FCD34D" stroke="#1E293B" stroke-width="2.5"/>
+    <circle cx="82" cy="-26" r="5" fill="#FCD34D" stroke="#1E293B" stroke-width="2.5"/>
+  </g>
+
+  <!-- Soft wavy voice/swallow accents -->
+  <g fill="none" stroke="#10B981" stroke-width="4.5" stroke-linecap="round" opacity="0.75">
+    <path d="M98 228c-10 14-10 34 0 48"/>
+    <path d="M414 228c10 14 10 34 0 48"/>
+  </g>
+</svg>

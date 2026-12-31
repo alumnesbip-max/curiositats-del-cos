@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M398 112l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M108 386l4-11 4 11 11 4-11 4-4 11-4-11-11-4z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+  <circle cx="118" cy="124" r="6" fill="#FF6B57"/>
+  <circle cx="406" cy="368" r="7" fill="#1B9AAA"/>
+  <circle cx="348" cy="84" r="5" fill="#10B981"/>
+
+  <!-- Sound waves entering ear -->
+  <g fill="none" stroke="#1B9AAA" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M72 204c-12 24-12 56 0 80"/>
+    <path d="M52 184c-18 36-18 84 0 120"/>
+  </g>
+
+  <!-- Friendly outer ear illustration -->
+  <g>
+    <path d="M124 148c44-28 106-6 118 46 8 34-2 68-14 96-14 34-18 76-50 86-28 8-54-12-56-40-2-22 10-38 8-58-2-18-18-24-22-48-4-28 0-62 16-82z" fill="#F7C6A3" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Inner ear contour -->
+    <path d="M128 176c26-16 66-2 72 34 6 32-12 54-20 76-8 22-4 50-24 58-16 6-26-8-22-24 4-16 18-26 14-46-4-18-22-26-26-48-4-20-6-40 6-50z" fill="#EAA580" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Ear canal leading into cross-section -->
+    <path d="M158 242h110" stroke="#E08F6A" stroke-width="26" stroke-linecap="round"/>
+    <path d="M158 228h104M158 256h104" stroke="#1E293B" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Eardrum oval -->
+    <ellipse cx="262" cy="242" rx="10" ry="22" fill="#FF9585" stroke="#1E293B" stroke-width="5"/>
+  </g>
+
+  <!-- Magnifying glass zooming in on stapes + rice grain -->
+  <g>
+    <!-- Dotted zoom connector lines -->
+    <path d="M268 224l42-86M268 260l42 96" stroke="#1B9AAA" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+    <!-- Handle -->
+    <path d="M394 338l54 68" stroke="#1E293B" stroke-width="24" stroke-linecap="round"/>
+    <path d="M394 338l54 68" stroke="#FF6B57" stroke-width="14" stroke-linecap="round"/>
+    <!-- Outer rim -->
+    <circle cx="338" cy="238" r="108" fill="#1B9AAA" stroke="#1E293B" stroke-width="6.5"/>
+    <!-- Glass circle -->
+    <circle cx="338" cy="238" r="92" fill="#E6F6F8" stroke="#1E293B" stroke-width="5"/>
+    <!-- Glass reflection arcs -->
+    <path d="M276 184c14-18 34-28 54-30" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="268" cy="206" r="5" fill="#FFFFFF" opacity="0.85"/>
+
+    <!-- Tiny stirrup-shaped stapes bone (estrep) -->
+    <g transform="translate(268, 200)">
+      <!-- Head/neck -->
+      <path d="M24 2c8-2 14 4 14 12v10c14 6 22 22 22 44H46c0-18-6-28-16-28s-16 10-16 28H0c0-22 10-38 24-44V14c0-6 0-10 0-12z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+      <!-- Footplate -->
+      <rect x="-2" y="64" width="64" height="14" rx="7" fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5"/>
+      <!-- Hollow arch inner cutout -->
+      <path d="M16 64c0-18 6-28 14-28s14 10 14 28z" fill="#E6F6F8" stroke="#1E293B" stroke-width="4.5"/>
+      <!-- Bone shading -->
+      <path d="M8 71h44" stroke="#E5D3AD" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Equal/compare divider -->
+    <path d="M342 232h14M342 244h14" stroke="#1B9AAA" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Single grain of rice next to it -->
+    <g transform="translate(376, 198) rotate(14)">
+      <path d="M15 0c11 0 20 18 20 38s-9 40-20 40S0 58 0 38 6 0 15 0z" fill="#FFFFFF" stroke="#1E293B" stroke-width="5.5"/>
+      <path d="M13 14c-6 14-6 36 0 50" fill="none" stroke="#EEDFB9" stroke-width="4.5" stroke-linecap="round"/>
+      <ellipse cx="21" cy="24" rx="3.5" ry="9" fill="#FFFBF2"/>
+    </g>
+  </g>
+</svg>

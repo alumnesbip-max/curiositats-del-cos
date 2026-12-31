@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles & playful flexibility motion lines -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M138 124c-26 38-32 82-18 126" stroke="#1B9AAA" stroke-width="5" stroke-dasharray="10 10"/>
+    <path d="M368 238c24 44 26 98 6 146" stroke="#F59E0B" stroke-width="5" stroke-dasharray="10 10"/>
+    <!-- Bend arrows -->
+    <path d="M114 146l24-24 6 32" stroke="#1B9AAA" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M358 364l18 22 22-18" stroke="#F59E0B" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <path d="M388 118l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="118" cy="368" r="7" fill="#FF6B57"/>
+  <circle cx="408" cy="212" r="5" fill="#10B981"/>
+
+  <!-- Graceful curved S-shaped spine made of stacked rounded vertebrae + teal cushion discs -->
+  <g>
+    <!-- Delicate back spinous tips curving nicely -->
+    <!-- Vertebra 1 (top) -->
+    <g transform="translate(262, 82) rotate(16)">
+      <path d="M18-4h34c8 0 12 10 4 16H18z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-28" y="-12" width="56" height="22" rx="9" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="234" y="96" width="46" height="8" rx="4" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(14 257 100)"/>
+
+    <!-- V2 -->
+    <g transform="translate(250, 122) rotate(12)">
+      <path d="M18-4h36c8 0 12 10 4 16H18z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-30" y="-12" width="60" height="23" rx="9" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="220" y="137" width="50" height="8" rx="4" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(8 245 141)"/>
+
+    <!-- V3 -->
+    <g transform="translate(238, 164) rotate(4)">
+      <path d="M20-4h40c8 0 12 11 4 16H20z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-32" y="-12" width="64" height="24" rx="9" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="206" y="180" width="54" height="9" rx="4" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(-4 233 184)"/>
+
+    <!-- V4 -->
+    <g transform="translate(234, 206) rotate(-8)">
+      <path d="M22-4h42c8 0 12 11 4 16H22z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-34" y="-13" width="68" height="25" rx="9" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="210" y="222" width="56" height="9" rx="4" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(-12 238 226)"/>
+
+    <!-- V5 -->
+    <g transform="translate(242, 248) rotate(-14)">
+      <path d="M22-4h44c8 0 12 12 4 18H22z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-36" y="-13" width="72" height="26" rx="10" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="220" y="266" width="60" height="9" rx="4" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(-10 250 270)"/>
+
+    <!-- V6 -->
+    <g transform="translate(256, 292) rotate(-6)">
+      <path d="M24-4h44c8 0 12 12 4 18H24z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-38" y="-14" width="76" height="27" rx="10" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="230" y="310" width="62" height="10" rx="5" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(4 261 315)"/>
+
+    <!-- V7 -->
+    <g transform="translate(262, 336) rotate(8)">
+      <path d="M26-4h44c8 0 12 12 4 18H26z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-40" y="-14" width="80" height="28" rx="10" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+    <rect x="228" y="356" width="64" height="10" rx="5" fill="#4DC0CE" stroke="#1E293B" stroke-width="3" transform="rotate(12 260 361)"/>
+
+    <!-- V8 (lower lumbar) -->
+    <g transform="translate(256, 382) rotate(14)">
+      <path d="M26-4h44c8 0 12 12 4 18H26z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-42" y="-14" width="84" height="29" rx="10" fill="#FAF3E0" stroke="#1E293B" stroke-width="5"/>
+    </g>
+
+    <!-- Sacrum / tailbone tip -->
+    <path d="M208 408l80 18c-8 24-26 38-52 38-18 0-30-16-28-56z" fill="#FAF3E0" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M224 426h42M230 442h28" stroke="#E5D3AD" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

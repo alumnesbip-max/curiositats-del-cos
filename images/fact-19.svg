@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFBF2"/>
+  <!-- Sparkles -->
+  <path d="M112 108l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M404 388l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#6EE7B7" stroke="#10B981" stroke-width="3"/>
+
+  <!-- Big Renewal Swirl Cycle Arrows -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top fresh mint arc -->
+    <path d="M126 196A146 146 0 0 1 386 196" stroke="#10B981" stroke-width="18"/>
+    <path d="M360 156l32 46-48 8" stroke="#10B981" stroke-width="18"/>
+    <!-- Bottom warm marigold arc -->
+    <path d="M386 316A146 146 0 0 1 126 316" stroke="#F59E0B" stroke-width="18"/>
+    <path d="M152 356l-32-46 48-8" stroke="#F59E0B" stroke-width="18"/>
+  </g>
+
+  <!-- Crisp dark outlines for cycle arrows -->
+  <g fill="none" stroke="#1E293B" stroke-width="4" stroke-dasharray="6 14" opacity="0.25">
+    <circle cx="256" cy="256" r="176"/>
+  </g>
+
+  <!-- Floating sparkling fresh cells (right side) & fading old cells (left side) -->
+  <g>
+    <!-- Fresh bright cells -->
+    <circle cx="384" cy="128" r="18" fill="#A7F3D0" stroke="#10B981" stroke-width="4.5"/>
+    <circle cx="422" cy="196" r="13" fill="#6EE7B7" stroke="#10B981" stroke-width="4"/>
+    <circle cx="412" cy="264" r="16" fill="#A7F3D0" stroke="#10B981" stroke-width="4.5"/>
+    <!-- Older soft faded cells -->
+    <circle cx="116" cy="296" r="16" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/>
+    <circle cx="98" cy="236" r="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3.5"/>
+    <circle cx="128" cy="364" r="14" fill="#EEDFB9" stroke="#CBB483" stroke-width="4"/>
+  </g>
+
+  <!-- Center Healthy Renewing Bone -->
+  <g transform="translate(256, 256) rotate(-32)">
+    <path d="M-24-72c-18-4-28-20-22-36 6-16 26-22 40-14 4 2 6 4 6 6 0-2 2-4 6-6 14-8 34-2 40 14 6 16-4 32-22 36v144c18 4 28 20 22 36-6 16-26 22-40 14-4-2-6-4-6-6 0 2-2 4-6 6-14 8-34 2-40-14-6-16 4-32 22-36z" fill="#FAF3E0" stroke="#1E293B" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Left half subtly older tint, right half sparkling fresh ivory -->
+    <path d="M-14-60v120" stroke="#EEDFB9" stroke-width="14" stroke-linecap="round"/>
+    <path d="M12-60v120" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cute miniature clock badge bottom-right showing time cycle -->
+  <g transform="translate(384, 344)">
+    <circle cx="0" cy="0" r="32" fill="#FFFFFF" stroke="#1E293B" stroke-width="5.5"/>
+    <circle cx="0" cy="0" r="24" fill="#FEF6E4"/>
+    <path d="M0 0V-14M0 0l10 8" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="4" fill="#FF6B57"/>
+  </g>
+</svg>
